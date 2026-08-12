@@ -16,9 +16,10 @@ def main() -> None:
     for m in pe.predictions(limit=10):
         home = m.get("home_team", "?")
         away = m.get("away_team", "?")
+        # The /v1/predictions rows carry p_home / p_draw / p_away probabilities.
         print(
             f"{home:>22}  vs  {away:<22}  "
-            f"H {pct(m.get('prob_home'))}  D {pct(m.get('prob_draw'))}  A {pct(m.get('prob_away'))}"
+            f"H {pct(m.get('p_home'))}  D {pct(m.get('p_draw'))}  A {pct(m.get('p_away'))}"
         )
 
 
