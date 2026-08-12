@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "playerelo"
+version = "0.1.0"
+description = "Python client for the PlayerElo football prediction & data API (player-level Elo ratings, match predictions, history)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = [
+    "football",
+    "soccer",
+    "prediction",
+    "api",
+    "elo",
+    "ratings",
+    "betting",
+    "football-data",
+]
+authors = [{ name = "PlayerElo" }]
+dependencies = []                       # stdlib only — no third-party deps
+
+[project.urls]
+Homepage = "https://playerelo.football/api-access"
+Documentation = "https://playerelo.football/football-prediction-api"
+Source = "https://github.com/mwolters-cmyk/football-prediction-api-python"
+
+[tool.setuptools]
+packages = ["playerelo"]
